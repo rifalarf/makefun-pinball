@@ -1,0 +1,8 @@
+skills/
+BRIEF-*.md
+PROMPT-*.md
+node_modules/
+out/
+package.json
+package-lock.json
+agy-*.log
